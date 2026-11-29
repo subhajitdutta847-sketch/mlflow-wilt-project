@@ -1,0 +1,16 @@
+creation_timestamp: 1795934074720
+current_stage: None
+deployment_job_state: null
+description: null
+last_updated_timestamp: 1795934074720
+model_id: m-7043899953ab4c7c8111270186b4d890
+name: wilt-model
+run_id: 14b422d4cf844d2b917ae5177cd79208
+run_link: null
+source: models:/m-7043899953ab4c7c8111270186b4d890
+status: READY
+status_message: null
+storage_location: file:./mlruns/909505011511726642/models/m-7043899953ab4c7c8111270186b4d890/artifacts
+user_id: null
+version: 50
+workspace: default
