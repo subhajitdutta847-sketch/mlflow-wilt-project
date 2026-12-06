@@ -1,0 +1,14 @@
+artifact_uri: file:./mlruns/909505011511726642/fee31de113844b64a1c4b3f47c298bfa/artifacts
+end_time: 1796539353967
+entry_point_name: ''
+experiment_id: '909505011511726642'
+lifecycle_stage: active
+run_id: fee31de113844b64a1c4b3f47c298bfa
+run_name: baseline_logreg
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796539350408
+status: 3
+tags: []
+user_id: runner

@@ -1,0 +1,14 @@
+artifact_uri: file:./mlruns/909505011511726642/939f5d77c878443296fe314467a0f3d1/artifacts
+end_time: 1796539360560
+entry_point_name: ''
+experiment_id: '909505011511726642'
+lifecycle_stage: active
+run_id: 939f5d77c878443296fe314467a0f3d1
+run_name: logreg_v2_scaled
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1796539357417
+status: 3
+tags: []
+user_id: runner
